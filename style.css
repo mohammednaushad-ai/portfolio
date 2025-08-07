@@ -1,0 +1,40 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color:#92A9BD;
+    background-image: url(OIP\ \(1\).jpeg);
+    
+  }
+  header{
+      background-color: #1B3C53;
+      color: #F9F3EF;
+      background-image: url(Free-Desktop-Black-And-Red-Backgrounds.jpg);
+        }
+
+  .js{
+    text-align: justify;
+  } 
+  /* making the grid badges resonsive */
+  span{
+    width:90%;
+    background-image: url(red.jpg);
+    color:black;
+  }  
+  /* increasing border radius and add unique background color */
+  section{
+    border: 1px solid black;
+    margin-bottom: 5%;
+    border-radius: 15px;
+    background-color: #F9F3EF;
+    height: 95%;
+    background-image: url(red2.jpg);
+    color: white;
+  }  
+  
+  h1 {
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+  }
+  ul li {
+    margin-bottom: 0.75rem;
+  }
+  
